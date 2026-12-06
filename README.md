@@ -12,9 +12,9 @@
 
 ---
 
-### 🔧 What I do
-- Verify and integrate complex systems: test planning, requirements, test automation
-- Data and ML work at NASA; AI research at Apple (EMNLP 2025, Industry Track)
+### 💡 What I'm passionate about
+- **Systems engineering and integration:** making many different pieces work together as one system
+- **Artificial intelligence, machine learning and NLP:** building models that understand and work with language
 
 ### 🧰 Skills
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
