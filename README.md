@@ -14,7 +14,7 @@
 
 ### 💡 What I'm passionate about
 - **Systems engineering and integration:** making many different pieces work together as one system
-- **Artificial intelligence, machine learning and NLP:** building models that understand and work with language
+- **Artificial intelligence, machine learning and NLP**
 
 ### 🧰 Skills
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
